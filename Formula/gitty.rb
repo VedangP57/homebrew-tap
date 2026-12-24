@@ -1,25 +1,25 @@
 class Gitty < Formula
   desc "A fast terminal git client with the GitHub Desktop experience"
   homepage "https://gitty.runs-on.dev"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/VedangP57/gitty/releases/download/v0.3.0/gitty-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "260b1710bb4adf57b9328c4afa1d8746ec5ad28be3526704845723a191fc147a"
+      url "https://github.com/VedangP57/gitty/releases/download/v0.3.1/gitty-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "fbe2c20ee83b7321a3968ffed71d39106cab4f9eb81c9f999261ee6b5d6945a0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/VedangP57/gitty/releases/download/v0.3.0/gitty-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "2c7c0ca2ba2766f14a6e5f1d3d9219d1bec4d07626c3e4db5e8d2a14ac3db726"
+      url "https://github.com/VedangP57/gitty/releases/download/v0.3.1/gitty-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "218b1a542d2286f46edfbbf3a4ebc6150646416e87e8a1c3257f764271937493"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/VedangP57/gitty/releases/download/v0.3.0/gitty-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cb157f7981c058a1adfa2ce23ee341a8391c079ef71472cc1e9c1aba85a35a5f"
+      url "https://github.com/VedangP57/gitty/releases/download/v0.3.1/gitty-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8dd1815510a777617a640a116457140145701aad3ae01e5db2e03d674280f8a1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/VedangP57/gitty/releases/download/v0.3.0/gitty-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2f3b24b1679f184054680a045d6eb06f6b6a3722aab6fff1552c5c2cfe5316f6"
+      url "https://github.com/VedangP57/gitty/releases/download/v0.3.1/gitty-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b1be4aa69a764e68f5aee16147639fe03fd13190f43cc42428bf1115b830f42c"
     end
   end
   license "MIT"
